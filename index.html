@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tilak Raj – Developer and Security Student</title>
+<meta name="claude:search" content="Space-themed personal portfolio of Tilak Raj, a computer science student focused on network security and application development. Has a starfield background, an orbiting diagram of tools, a mission-style timeline of a cybersecurity internship, and intrusion-detection projects. Dark space theme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#060A18;--surface:#0E1530;--ink:#E9EEFF;--muted:#9AA6CC;--line:#1F2A52;--accent:#7DE3F4;--accent2:#FFB454;
+  --nav:rgba(6,10,24,.82);--star:255,255,255;--neb1:rgba(110,90,255,.22);--neb2:rgba(255,180,84,.08);--glow:rgba(125,227,244,.28);
+  color-scheme:dark;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:400 17px/1.65 Manrope,system-ui,sans-serif;background:
+  radial-gradient(900px 600px at 85% -5%,var(--neb1),transparent 70%),
+  radial-gradient(700px 500px at -5% 45%,var(--neb2),transparent 70%),var(--bg);background-color:var(--bg)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:30}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer,header{position:relative;z-index:1}
+h1,h2,h3{font-family:Sora,Manrope,system-ui,sans-serif;margin:0;line-height:1.12}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--nav);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font:700 1.05rem Sora,sans-serif;color:var(--ink);text-decoration:none}
+nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:999px;font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--ink)}
+nav a[aria-current="true"]{color:var(--ink);background:var(--glow)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;padding:64px 0 48px;min-height:min(86vh,760px)}
+.hero h1{font-size:clamp(3rem,8vw,5.6rem);font-weight:700;letter-spacing:-.03em}
+.lead{font-size:1.2rem;color:var(--muted);max-width:36ch;margin:20px 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:600;border:1.5px solid var(--line);color:var(--ink);background:var(--surface)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.btn:hover{box-shadow:0 0 0 4px var(--glow)}
+.orbit{width:100%;max-width:520px;justify-self:center}
+.orbit svg{width:100%;height:auto;display:block;overflow:visible}
+.ring{fill:none;stroke:var(--line);stroke-width:1;stroke-dasharray:2 6}
+.spin{transform-origin:250px 250px;animation:spin var(--d) linear infinite}
+.lbl{font:600 13px Manrope,sans-serif;fill:var(--ink);text-anchor:middle;transform-box:fill-box;transform-origin:center;animation:spin var(--d) linear infinite reverse}
+.planet{fill:var(--accent)}.planet.b{fill:var(--accent2)}
+.core{font:700 22px Sora,sans-serif;fill:var(--bg);text-anchor:middle}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden;margin-bottom:24px}
+.stat{padding:22px 20px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font:700 2.1rem Sora,sans-serif;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.92rem}
+section{padding:72px 0}
+section h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:32px}
+.about{max-width:64ch;color:var(--muted);font-size:1.1rem}
+.tl{position:relative;margin:0;padding:0 0 0 36px;list-style:none}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--accent),var(--accent2))}
+.tl li{position:relative;margin-bottom:40px}
+.tl li::before{content:"";position:absolute;left:-36px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent);box-shadow:0 0 0 5px var(--glow)}
+.tl li:last-child{margin-bottom:0}
+.tl h3{font-size:1.3rem}
+.when{color:var(--accent2);font-weight:600;margin:4px 0 12px}
+.tl ul{margin:0;padding-left:20px;max-width:70ch;color:var(--muted)}
+.tl ul li{margin-bottom:8px}
+.tl ul li::before{display:none}
+.proj{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:var(--accent);box-shadow:0 0 32px var(--glow)}
+.card h3{font-size:1.3rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:.88rem;color:var(--muted)}
+.card ul.pts{margin:0;padding-left:20px;color:var(--muted)}
+.card .more{margin-top:auto;font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.sk{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px}
+.sk h3{font-size:1.05rem;margin-bottom:12px}
+.contact .big{font:70 clamp(1.2rem,4.2vw,2.2rem) Sora,sans-serif;word-break:break-word;text-decoration:none}
+.contact ul{list-style:none;padding:0;margin:24px 0 0;display:flex;gap:12px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;padding:40px 0 24px;min-height:0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .proj,.skills{grid-template-columns:1fr}
+  .brand{display:none}
+}
+@media (prefers-reduced-motion: reduce){.spin,.lbl{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Tilak Raj</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>Tilak Raj</h1>
+    <p class="lead">Computer science student building tools that capture, classify and explain what happens on a network.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Contact me</a>
+    </div>
+  </div>
+  <div class="orbit">
+    <svg viewBox="0 0 500 500" role="img" aria-label="Diagram of the tools Tilak uses, orbiting a central core">
+      <defs><radialGradient id="g"><stop offset="0" stop-color="var(--accent2)"/><stop offset="1" stop-color="var(--accent)"/></radialGradient></defs>
+      <circle cx="250" cy="250" r="64" fill="var(--glow)"/>
+      <circle cx="250" cy="250" r="38" fill="url(#g)"/>
+      <text class="core" x="250" y="258">TR</text>
+      <circle class="ring" cx="250" cy="250" r="80"/><circle class="ring" cx="250" cy="250" r="135"/><circle class="ring" cx="250" cy="250" r="190"/>
+      <g class="spin" style="--d:40s">
+        <circle class="planet" cx="319" cy="290" r="7"/><text class="lbl" style="--d:40s" x="319" y="316">Python</text>
+        <circle class="planet b" cx="181" cy="210" r="7"/><text class="lbl" style="--d:40s" x="181" y="236">Scapy</text>
+      </g>
+      <g class="spin" style="--d:75s">
+        <circle class="planet" cx="227" cy="383" r="7"/><text class="lbl" style="--d:75s" x="227" y="409">Suricata</text>
+        <circle class="planet b" cx="273" cy="117" r="7"/><text class="lbl" style="--d:75s" x="273" y="143">Streamlit</text>
+      </g>
+      <g class="spin" style="--d:120s">
+        <circle class="planet" cx="71" cy="315" r="7"/><text class="lbl" style="--d:120s" x="71" y="341">React Native</text>
+        <circle class="planet b" cx="429" cy="185" r="7"/><text class="lbl" style="--d:120s" x="429" y="211">Node.js</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <p class="about">I’m a B.Tech student in Computer Science and Engineering at Jaypee University of Engineering and Technology. I enjoy working through data line by line, recording what happens accurately, and explaining it step by step. My focus is network security, and I’m curious about AI and how models learn to understand human actions.</p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <ol class="tl">
+    <li>
+      <h3>Cybersecurity Intern, CodeAlpha</h3>
+      <p class="when">June 2026 – July 2026</p>
+      <ul>
+        <li>Reviewed live network traffic and security alerts, classifying severity in real time.</li>
+        <li>Captured and parsed packets to record source, destination, protocol, ports and payload for each event.</li>
+        <li>Validated every input before acting on it, following defined response rules and quality standards.</li>
+        <li>Measured classification quality against labelled data and presented findings in a real-time dashboard.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Applications Developer, The Craving Chaser</h3>
+      <p class="when">March 2026 – April 2026</p>
+      <ul>
+        <li>Built a mobile ordering platform with React Native and Node.js that mapped the kitchen and order workflow end to end.</li>
+        <li>Worked with store staff to understand daily tasks, then improved the ordering process to reduce checkout time.</li>
+      </ul>
+    </li>
+  </ol>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="proj">
+    <article class="card">
+      <h3>Network Intrusion Detection: Automated Triage and Response</h3>
+      <ul class="chips"><li>Python</li><li>Suricata</li><li>Streamlit</li></ul>
+      <ul class="pts">
+        <li>A five-module pipeline covering alert triage, response, dashboard, evaluation and test data.</li>
+        <li>Automated tests cover every decision branch, and all six pass.</li>
+      </ul>
+      <a class="more" href="https://github.com/Tilak-Raj01/cybersecurity">View source on GitHub</a>
+    </article>
+    <article class="card">
+      <h3>Packet Sniffer and Protocol Analyzer</h3>
+      <ul class="chips"><li>Python</li><li>Scapy</li></ul>
+      <ul class="pts">
+        <li>Captures live traffic and records addresses, protocol type and ports for every packet.</li>
+        <li>Shows a live preview of packet contents so activity can be inspected by hand.</li>
+      </ul>
+      <a class="more" href="https://github.com/Tilak-Raj01/cybersecurity">View source on GitHub</a>
+    </article>
+    <article class="card">
+      <h3>Cybersecurity</h3>
+      <ul class="chips"><li>Python</li><li>ONNX</li></ul>
+      <ul class="pts">
+        <li>A collection of cybersecurity projects with backend, frontend and test code.</li>
+        <li>Includes an IoT intrusion-detection model exported to ONNX for edge use.</li>
+      </ul>
+      <a class="more" href="https://github.com/Tilak-Raj01/Cybersecurity">View source on GitHub</a>
+    </article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="sk"><h3>Languages</h3><ul class="chips"><li>Python</li><li>Java</li><li>C</li><li>C++</li><li>MySQL</li><li>Kotlin</li><li>XML</li><li>HTML</li></ul></div>
+    <div class="sk"><h3>Tools</h3><ul class="chips"><li>Scapy</li><li>Suricata</li><li>Streamlit</li><li>pandas</li><li>Git and GitHub</li><li>Linux</li><li>Wireshark</li></ul></div>
+    <div class="sk"><h3>Security</h3><ul class="chips"><li>Packet capture and parsing</li><li>Alert triage</li><li>Severity classification</li><li>Precision and recall</li></ul></div>
+    <div class="sk"><h3>Ways of working</h3><ul class="chips"><li>Written guidelines</li><li>Careful documentation</li><li>Consistent quality</li><li>Clear English</li></ul></div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <p class="about"><strong style="color:var(--ink)">B.Tech, Computer Science and Engineering</strong><br>Jaypee University of Engineering and Technology, 2024 – present</p>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <a class="big" href="mailto:Rajt41883@gmail.com">Rajt41883@gmail.com</a>
+  <ul>
+    <li><a class="btn" href="https://github.com/Tilak-Raj01">GitHub</a></li>
+    <li><a class="btn" href="https://linkedin.com/in/tilak-raj-8b787b325">LinkedIn</a></li>
+  </ul>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Tilak Raj</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+
+  var c=document.getElementById('sky'),x=c.getContext('2d'),stars=[],reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,rgb='255,255,255';
+  function size(){c.width=innerWidth;c.height=innerHeight;stars=[];var n=Math.min(180,Math.floor(innerWidth*innerHeight/9000));
+    for(var i=0;i<n;i++)stars.push({x:Math.random()*c.width,y:Math.random()*c.height,r:Math.random()*1.3+.3,p:Math.random()*6.28,s:Math.random()*.02+.005})}
+  function paint(t){
+    rgb=getComputedStyle(root).getPropertyValue('--star').trim()||'255,255,255';
+    x.clearRect(0,0,c.width,c.height);
+    for(var i=0;i<stars.length;i++){var s=stars[i],a=.25+.45*(.5+.5*Math.sin(s.p+(reduce?0:(t||0)*s.s*.1)));
+      x.fillStyle='rgba('+rgb+','+(rgb==='255,255,255'?a:a*.5)+')';x.beginPath();x.arc(s.x,s.y,s.r,0,6.28);x.fill()}
+  }
+  function loop(t){paint(t);requestAnimationFrame(loop)}
+  addEventListener('resize',function(){size();paint()});
+  size();paint();if(!reduce)requestAnimationFrame(loop);
+
+  var links=document.querySelectorAll('nav a'),io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute('aria-current')});
+      var a=document.querySelector('nav a[href="#'+e.target.id+'"]');
+      if(a)a.setAttribute('aria-current','true')}})
+  },{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('section[id]').forEach(function(s){io.observe(s)});
+
+  var nums=document.querySelectorAll('[data-to]'),co=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(!e.isIntersecting)return;
+      co.unobserve(e.target);
+      var el=e.target,to=+el.dataset.to,d=+el.dataset.dec,suf=el.dataset.suf||'';
+      if(reduce){return}var t0=null;
+      (function step(t){if(!t0)t0=t;
+        var p=Math.min((t-t0)/1200,1);
+        el.textContent=(to*(1-Math.pow(1-p,3))).toFixed(d)+suf;
+        if(p<1)requestAnimationFrame(step)})(performance.now())})
+  },{threshold:.6});
+  nums.forEach(function(n){co.observe(n)});
+})();
+</script>
+</body>
+</html>
